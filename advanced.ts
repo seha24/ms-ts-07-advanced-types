@@ -3,30 +3,43 @@
 //---------------------------------------------------------------------------------------------------------
 //--------------------------------- 96. Making Sense of Index Types
 
-type DataStore = {
-  [prop: string]: number | string | boolean;
-};
-
 // type DataStore = {
-//   [prop: string | symbol | number]: number | string | boolean;
+//   [prop: string]: number | string | boolean;
 // };
 
-let store: DataStore = {};
+// // type DataStore = {
+// //   [prop: string | symbol | number]: number | string | boolean;
+// // };
 
-store.id = 5;
-store.isOpen = true;
-store.role = 'admin';
+// let store: DataStore = {};
 
-console.log(store);
+// store.id = 5;
+// store.isOpen = true;
+// store.role = 'admin';
+
+// console.log(store);
 
 //---------------------------------------------------------------------------------------------------------
 //---------------------------------------------------------------------------------------------------------
 //---------------------------------------------------------------------------------------------------------
 //--------------------------------- 97. Constant Types with as const
 
-// let roles = ['admin', 'guest', 'editor'];
-// roles.push('Simple user');
+// // let roles = ['admin', 'guest', 'editor'];
+// // roles.push('Simple user');
 
-let roles = ['admin', 'guest', 'editor'] as const;
-// roles.push('Simple user');
-const firstRole = roles[0];
+// let roles = ['admin', 'guest', 'editor'] as const;
+// // roles.push('Simple user');
+// const firstRole = roles[0];
+
+//---------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------
+//--------------------------------- 98. Revisiting the Record Type
+
+type DataStore = {
+  [prop: string]: number | string | boolean;
+};
+
+let someObj: Record<string, number | string | boolean>; //same to DataStore
+
+let store: DataStore = {};

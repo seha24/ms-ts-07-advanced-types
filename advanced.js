@@ -4,21 +4,6 @@
 //---------------------------------------------------------------------------------------------------------
 //--------------------------------- 96. Making Sense of Index Types
 Object.defineProperty(exports, "__esModule", { value: true });
-// type DataStore = {
-//   [prop: string | symbol | number]: number | string | boolean;
-// };
+let someObj; //same to DataStore
 let store = {};
-store.id = 5;
-store.isOpen = true;
-store.role = 'admin';
-console.log(store);
-//---------------------------------------------------------------------------------------------------------
-//---------------------------------------------------------------------------------------------------------
-//---------------------------------------------------------------------------------------------------------
-//--------------------------------- 97. Constant Types with as const
-// let roles = ['admin', 'guest', 'editor'];
-// roles.push('Simple user');
-let roles = ['admin', 'guest', 'editor'];
-// roles.push('Simple user');
-const firstRole = roles[0];
 //# sourceMappingURL=advanced.js.map
