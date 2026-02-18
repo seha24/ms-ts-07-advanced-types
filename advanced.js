@@ -12,4 +12,13 @@ store.id = 5;
 store.isOpen = true;
 store.role = 'admin';
 console.log(store);
+//---------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------
+//--------------------------------- 97. Constant Types with as const
+// let roles = ['admin', 'guest', 'editor'];
+// roles.push('Simple user');
+let roles = ['admin', 'guest', 'editor'];
+// roles.push('Simple user');
+const firstRole = roles[0];
 //# sourceMappingURL=advanced.js.map
