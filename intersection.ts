@@ -24,20 +24,20 @@
 // type AccessedDatabaseData = DatabaseData & Status;
 
 //---2
-interface FileData {
-  path: string;
-  content: string;
-}
+// interface FileData {
+//   path: string;
+//   content: string;
+// }
 
-interface DatabaseData {
-  connectionUrl: string;
-  credentials: string;
-}
+// interface DatabaseData {
+//   connectionUrl: string;
+//   credentials: string;
+// }
 
-interface Status {
-  isOpen: boolean;
-  errorMessage?: string;
-}
+// interface Status {
+//   isOpen: boolean;
+//   errorMessage?: string;
+// }
 
-interface AccessedFileData extends FileData, Status {}
-interface AccessedDatabaseData extends DatabaseData, Status {}
+// interface AccessedFileData extends FileData, Status {}
+// interface AccessedDatabaseData extends DatabaseData, Status {}
