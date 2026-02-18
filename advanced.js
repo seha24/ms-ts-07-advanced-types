@@ -4,6 +4,58 @@
 //---------------------------------------------------------------------------------------------------------
 //--------------------------------- 96. Making Sense of Index Types
 Object.defineProperty(exports, "__esModule", { value: true });
-let someObj; //same to DataStore
-let store = {};
+// type DataStore = {
+//   [prop: string]: number | string | boolean;
+// };
+// // type DataStore = {
+// //   [prop: string | symbol | number]: number | string | boolean;
+// // };
+// let store: DataStore = {};
+// store.id = 5;
+// store.isOpen = true;
+// store.role = 'admin';
+// console.log(store);
+//---------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------
+//--------------------------------- 97. Constant Types with as const
+// // let roles = ['admin', 'guest', 'editor'];
+// // roles.push('Simple user');
+// let roles = ['admin', 'guest', 'editor'] as const;
+// // roles.push('Simple user');
+// const firstRole = roles[0];
+//---------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------
+//--------------------------------- 98. Revisiting the Record Type
+// type DataStore = {
+//   [prop: string]: number | string | boolean;
+// };
+// let someObj: Record<string, number | string | boolean>; //same to DataStore
+// let store: DataStore = {};
+//---------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------
+//--------------------------------- 99. The satisfies Keyword
+// //---1
+// const dataEntries: Record<string, number> = {
+//   entry1: 0.5,
+//   entry2: -1.7,
+// };
+// dataEntries.entry3 = 0.66;
+// //---2
+// const dataEntries = {
+//   entry1: 0.5,
+//   entry2: -1.7,
+// };
+// dataEntries.entry3 = 0.66; //error
+//---3
+const dataEntries = {
+    entry1: 0.5,
+    entry2: -1.7,
+    entry3: -1.7,
+    // entry4: '-1.7', //error
+};
+dataEntries.entry3 = 0.66;
+//dataEntries.entry5 = 0.66; //error
 //# sourceMappingURL=advanced.js.map

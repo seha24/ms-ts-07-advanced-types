@@ -36,10 +36,42 @@
 //---------------------------------------------------------------------------------------------------------
 //--------------------------------- 98. Revisiting the Record Type
 
-type DataStore = {
-  [prop: string]: number | string | boolean;
-};
+// type DataStore = {
+//   [prop: string]: number | string | boolean;
+// };
 
-let someObj: Record<string, number | string | boolean>; //same to DataStore
+// let someObj: Record<string, number | string | boolean>; //same to DataStore
 
-let store: DataStore = {};
+// let store: DataStore = {};
+
+//---------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------
+//---------------------------------------------------------------------------------------------------------
+//--------------------------------- 99. The satisfies Keyword
+
+// //---1
+// const dataEntries: Record<string, number> = {
+//   entry1: 0.5,
+//   entry2: -1.7,
+// };
+
+// dataEntries.entry3 = 0.66;
+
+// //---2
+// const dataEntries = {
+//   entry1: 0.5,
+//   entry2: -1.7,
+// };
+
+// dataEntries.entry3 = 0.66; //error
+
+//---3
+const dataEntries = {
+  entry1: 0.5,
+  entry2: -1.7,
+  entry3: -1.7,
+  // entry4: '-1.7', //error
+} satisfies Record<string, number>;
+
+dataEntries.entry3 = 0.66;
+//dataEntries.entry5 = 0.66; //error
