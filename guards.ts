@@ -26,7 +26,7 @@
 //---------------------------------------------------------------------------------------------------------
 //---------------------------------------------------------------------------------------------------------
 //---------------------------------------------------------------------------------------------------------
-//--------------------------------- 91. Discriminated Unions
+//------------------------- 91. Discriminated Unions + 93 Outsourcing Type Guards & Using Type Predicates
 
 // type FileSource = { type: 'file'; path: string };
 // const fileSource: FileSource = {
@@ -58,32 +58,33 @@
 //---------------------------------------------------------------------------------------------------------
 //---------------------------------------------------------------------------------------------------------
 //--------------------------------- 92. Type Guards via instanceof
-class User {
-  constructor(public name: string) {}
 
-  join() {
-    // ...
-  }
-}
+// class User {
+//   constructor(public name: string) {}
 
-class Admin {
-  constructor(permissions: string[]) {}
+//   join() {
+//     // ...
+//   }
+// }
 
-  scan() {
-    // ...
-  }
-}
+// class Admin {
+//   constructor(permissions: string[]) {}
 
-const user = new User('Max');
-const admin = new Admin(['ban', 'restore']);
+//   scan() {
+//     // ...
+//   }
+// }
 
-type Entity = User | Admin;
+// const user = new User('Max');
+// const admin = new Admin(['ban', 'restore']);
 
-function init(entity: Entity) {
-  if (entity instanceof User) {
-    entity.join();
-    return;
-  }
+// type Entity = User | Admin;
 
-  entity.scan();
-}
+// function init(entity: Entity) {
+//   if (entity instanceof User) {
+//     entity.join();
+//     return;
+//   }
+
+//   entity.scan();
+// }

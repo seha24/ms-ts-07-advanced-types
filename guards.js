@@ -23,7 +23,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 //---------------------------------------------------------------------------------------------------------
 //---------------------------------------------------------------------------------------------------------
 //---------------------------------------------------------------------------------------------------------
-//--------------------------------- 91. Discriminated Unions
+//------------------------- 91. Discriminated Unions + 93 Outsourcing Type Guards & Using Type Predicates
 // type FileSource = { type: 'file'; path: string };
 // const fileSource: FileSource = {
 //   type: 'file',
@@ -49,28 +49,26 @@ Object.defineProperty(exports, "__esModule", { value: true });
 //---------------------------------------------------------------------------------------------------------
 //---------------------------------------------------------------------------------------------------------
 //--------------------------------- 92. Type Guards via instanceof
-class User {
-    name;
-    constructor(name) {
-        this.name = name;
-    }
-    join() {
-        // ...
-    }
-}
-class Admin {
-    constructor(permissions) { }
-    scan() {
-        // ...
-    }
-}
-const user = new User('Max');
-const admin = new Admin(['ban', 'restore']);
-function init(entity) {
-    if (entity instanceof User) {
-        entity.join();
-        return;
-    }
-    entity.scan();
-}
+// class User {
+//   constructor(public name: string) {}
+//   join() {
+//     // ...
+//   }
+// }
+// class Admin {
+//   constructor(permissions: string[]) {}
+//   scan() {
+//     // ...
+//   }
+// }
+// const user = new User('Max');
+// const admin = new Admin(['ban', 'restore']);
+// type Entity = User | Admin;
+// function init(entity: Entity) {
+//   if (entity instanceof User) {
+//     entity.join();
+//     return;
+//   }
+//   entity.scan();
+// }
 //# sourceMappingURL=guards.js.map
